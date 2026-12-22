@@ -1,0 +1,76 @@
+.bookshare-navbar {
+    background-color: var(--espresso);
+    padding: 20px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 4px 20px rgba(38, 24, 21, 0.12);
+}
+
+.bookshare-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--ivory);
+    letter-spacing: -1px;
+}
+
+.bookshare-logo span {
+    color: var(--rose);
+}
+
+.bookshare-links {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.bookshare-links a {
+    color: var(--ivory);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.bookshare-links a:hover {
+    color: var(--blush);
+}
+
+.bookshare-links .register-btn {
+    background-color: var(--blush);
+    color: var(--espresso);
+    padding: 11px 26px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.bookshare-links .register-btn:hover {
+    background-color: var(--rose);
+    color: var(--espresso);
+    transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+    .bookshare-navbar {
+        padding: 18px 5%;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .bookshare-logo {
+        font-size: 28px;
+    }
+
+    .bookshare-links {
+        gap: 20px;
+    }
+
+    .bookshare-links a {
+        font-size: 14px;
+    }
+
+    .bookshare-links .register-btn {
+        padding: 9px 18px;
+    }
+}
