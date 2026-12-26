@@ -280,3 +280,17 @@ html {
     font-size: 15px;
     margin-bottom: 0;
 }
+.home-page > .bookshare-footer {
+    margin-left: -6.82%;
+    margin-right: -6.82%;
+}
+
+@media (max-width: 768px) {
+    .home-page > .bookshare-footer {
+        margin-left: -5.56%;
+        margin-right: -5.56%;
+    }
+}
+.home-page {
+    padding-bottom: 0;
+}
