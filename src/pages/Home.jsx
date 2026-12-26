@@ -2,37 +2,12 @@ import "./Home.css";
 import heroBooks from "../assets/hero-books.avif";
 import BookCard from "../components/BookCard";
 import { useState } from "react";
+import books from "../data/books";
+import Footer from "../components/Footer";
 
 function Home() {
     const [search, setSearch] = useState("");
     const [category, setCategory] = useState("All");
-
-    const books = [
-        {
-            id: 1,
-            title: "Introduction to Java",
-            author: "Daniel Liang",
-            category: "Computer Science",
-            condition: "Good",
-            status: "Available"
-        },
-        {
-            id: 2,
-            title: "Database System Concepts",
-            author: "Abraham Silberschatz",
-            category: "Computer Science",
-            condition: "Like New",
-            status: "Available"
-        },
-        {
-            id: 3,
-            title: "Principles of Marketing",
-            author: "Philip Kotler",
-            category: "Business",
-            condition: "Good",
-            status: "Available"
-        }
-    ];
 
         const filteredBooks = books.filter(book =>
             book.title.toLowerCase().includes(search.toLowerCase()) &&
@@ -118,6 +93,7 @@ function Home() {
                 ))}
             </div>
             </section>
+             <Footer />
         </div>
     );
 }
