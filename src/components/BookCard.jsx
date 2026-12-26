@@ -1,5 +1,5 @@
 import "./BookCard.css";
-
+import { Link } from "react-router-dom";
 function BookCard(props) {
     return (
         <div className="book-card">
@@ -21,10 +21,9 @@ function BookCard(props) {
                     {props.book.status}
                 </p>
 
-                <button className="details-btn">
-                    View Details
-                </button>
-
+                <Link to={`/books/${props.book.id}`} className="details-btn">
+                 View Details
+                </Link>
             </div>
         </div>
     );
