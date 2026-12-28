@@ -1,0 +1,30 @@
+.book-form-card {
+    max-width: 600px;
+}
+.book-form-back {
+    display: inline-block;
+    color: #80505B;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    margin-bottom: 25px;
+}
+.book-form-back:hover {
+    color: var(--espresso);
+}
+.book-form-card select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px 16px;
+    border: 1px solid #E5D4CE;
+    border-radius: 8px;
+    background: #FFFDFC;
+    color: var(--espresso);
+    font-family: inherit;
+    font-size: 14px;
+    margin-bottom: 22px;
+    outline: none;
+}
+.book-form-card select:focus {
+    border-color: var(--rose);
+}
