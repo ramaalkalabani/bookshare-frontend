@@ -7,6 +7,7 @@ import Login from "./pages/Login";
 import Register from "./pages/Register";
 import MyBooks from "./pages/MyBooks";
 import BookForm from "./pages/BookForm";
+import Profile from "./pages/Profile";
 
 function App() {
   return (
@@ -21,6 +22,7 @@ function App() {
     <Route path="/my-books" element={<MyBooks />} />
     <Route path="/books/add" element={<BookForm />} />
     <Route path="/books/edit/:id" element={<BookForm />} />
+    <Route path="/profile" element={<Profile />} />
     
 
     </Routes>
