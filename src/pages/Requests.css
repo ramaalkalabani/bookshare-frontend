@@ -1,0 +1,249 @@
+.requests-page {
+    max-width: 1250px;
+    min-height: 85vh;
+    margin: 0 auto;
+    padding: 45px 6% 70px;
+}
+
+.requests-header {
+    margin-bottom: 30px;
+}
+
+.requests-header h1 {
+    font-size: 42px;
+    color: var(--espresso);
+    margin: 0 0 10px;
+}
+
+.requests-header p {
+    color: var(--cocoa);
+    font-size: 15px;
+    margin: 0;
+}
+
+.requests-tabs {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #E5D4CE;
+}
+
+.request-tab {
+    padding: 14px 24px;
+    border: 1px solid #E5D4CE;
+    border-radius: 8px;
+    background: white;
+    color: var(--cocoa);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.request-tab:hover {
+    background: var(--blush);
+}
+
+.request-tab.active {
+    background: var(--espresso);
+    color: var(--ivory);
+    border-color: var(--espresso);
+}
+
+.requests-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.request-card {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 25px;
+    background: white;
+    border: 1px solid #E5D4CE;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px rgba(38, 24, 21, 0.04);
+    transition: 0.2s;
+}
+
+.request-card:hover {
+    box-shadow: 0 8px 25px rgba(38, 24, 21, 0.08);
+}
+
+.request-cover {
+    width: 120px;
+    height: 160px;
+    flex-shrink: 0;
+    background: linear-gradient(145deg, #49302B, #80505B);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    box-sizing: border-box;
+}
+
+.request-cover span {
+    color: var(--ivory);
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+    text-align: center;
+    line-height: 1.5;
+    border: 1px solid #B77D88;
+    padding: 12px 6px;
+}
+
+.request-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.request-info .request-category {
+    color: #80505B;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 8px;
+}
+
+.request-info h3 {
+    color: var(--espresso);
+    font-size: 25px;
+    margin: 0 0 8px;
+}
+
+.request-info p {
+    color: var(--cocoa);
+    font-size: 14px;
+    margin: 0 0 10px;
+}
+
+.request-status {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-top: 5px;
+}
+
+.request-status.pending {
+    background: #FFF1D6;
+    color: #946317;
+}
+
+.request-status.accepted {
+    background: #E4F2E7;
+    color: #34734C;
+}
+
+.request-status.rejected {
+    background: #FCE5E5;
+    color: #A34343;
+}
+
+.request-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.accept-request-btn,
+.reject-request-btn {
+    padding: 11px 22px;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.accept-request-btn {
+    background: var(--espresso);
+    color: var(--ivory);
+    border: 1px solid var(--espresso);
+}
+
+.accept-request-btn:hover {
+    background: #80505B;
+    border-color: #80505B;
+}
+
+.reject-request-btn {
+    background: white;
+    color: #A34343;
+    border: 1px solid #D9A0A0;
+}
+
+.reject-request-btn:hover {
+    background: #FCE5E5;
+}
+
+.requests-empty {
+    background: white;
+    border: 1px solid #E5D4CE;
+    border-radius: 15px;
+    padding: 40px;
+    text-align: center;
+    color: var(--cocoa);
+}
+
+@media (max-width: 768px) {
+    .requests-header h1 {
+        font-size: 32px;
+    }
+
+    .request-card {
+        flex-wrap: wrap;
+        gap: 18px;
+        padding: 20px;
+    }
+
+    .request-cover {
+        width: 90px;
+        height: 130px;
+    }
+
+    .request-cover span {
+        font-size: 12px;
+    }
+
+    .request-info h3 {
+        font-size: 20px;
+    }
+
+    .request-actions {
+        width: 100%;
+        justify-content: flex-end;
+    }
+
+    .request-tab {
+        flex: 1;
+        padding: 12px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 480px) {
+    .requests-page {
+        padding: 30px 5% 50px;
+    }
+
+    .requests-tabs {
+        gap: 8px;
+    }
+
+    .request-card {
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .request-actions button {
+        flex: 1;
+    }
+}
