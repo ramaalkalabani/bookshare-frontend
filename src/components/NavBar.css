@@ -74,3 +74,11 @@
         padding: 9px 18px;
     }
 }
+
+.bookshare-links button {
+    border: none;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}

@@ -9,11 +9,12 @@ import MyBooks from "./pages/MyBooks";
 import BookForm from "./pages/BookForm";
 import Profile from "./pages/Profile";
 import Requests from "./pages/Requests";
+import ManageUsers from './pages/admin/ManageUsers';
 
 function App() {
   return (
   <BrowserRouter>
-    <NavBar />
+    <NavBar role="admin" />  
     <Routes>
     <Route path="/" element={<Home />} />
     <Route path="/books/:id" element={<BookDetails />} />
@@ -25,6 +26,7 @@ function App() {
     <Route path="/books/edit/:id" element={<BookForm />} />
     <Route path="/profile" element={<Profile />} />
     <Route path="/requests" element={<Requests />} />
+    <Route path="/admin/users" element={<ManageUsers />} />
     </Routes>
   </BrowserRouter>
   )
