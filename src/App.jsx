@@ -10,6 +10,7 @@ import BookForm from "./pages/BookForm";
 import Profile from "./pages/Profile";
 import Requests from "./pages/Requests";
 import ManageUsers from './pages/admin/ManageUsers';
+import ManageBooks from "./pages/admin/ManageBooks";
 
 function App() {
   return (
@@ -27,6 +28,7 @@ function App() {
     <Route path="/profile" element={<Profile />} />
     <Route path="/requests" element={<Requests />} />
     <Route path="/admin/users" element={<ManageUsers />} />
+    <Route path="/admin/books" element={<ManageBooks />} />
     </Routes>
   </BrowserRouter>
   )
